@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Games - Rayckons</title>
+  <link rel="stylesheet" href="games_css.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <header>
+    <div class="head-left">
+      <img src="../Images/logo.jpg" alt="Rayckons Logo" />
+    </div>
+
+    <div class="head-right">
+      <a href="../index.html">HOME</a>
+      <a href="../outfits/outfits_html.html">OUTFITS</a>
+      <a href="../figures/figures_html.html">FIGURES</a>
+
+      <div class="cart-icon" id="cart-btn">
+        <i class='bx bxs-cart'></i>
+        <span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="games-hero">
+    <h1>GAME COLLECTION</h1>
+    <p>Choose your next world, your next battle, your next legend.</p>
+  </section>
+
+  <section class="games-container">
+
+    <div class="game-card">
+      <img src="images/dark souls.jpg">
+      <h2>Dark Souls III</h2>
+      <span>$60</span>
+      <div class="card-buttons">
+        <a class="details-btn" href="Dark Souls III/Dark Souls III_html.html">View Details</a>
+        <button class="btn add-btn"
+          data-id="1"
+          data-name="Dark Souls III"
+          data-price="60"
+          data-image="images/dark souls.jpg">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="images/The Elder Scrolls V.jpg">
+      <h2>The Elder Scrolls V</h2>
+      <span>$55</span>
+      <div class="card-buttons">
+        <a class="details-btn" href="The Elder Scrolls V/The Elder Scrolls V_html.html">View Details</a>
+        <button class="btn add-btn"
+          data-id="2"
+          data-name="The Elder Scrolls V"
+          data-price="55"
+          data-image="images/The Elder Scrolls V.jpg">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="images/dota 2.jpeg">
+      <h2>Dota 2</h2>
+      <span>$0</span>
+      <div class="card-buttons">
+        <a class="details-btn" href="Dota 2/Dota 2_html.html">View Details</a>
+        <button class="btn add-btn"
+          data-id="3"
+          data-name="Dota 2"
+          data-price="0"
+          data-image="images/dota 2.jpeg">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="images/the witcher 3.jpeg">
+      <h2>The Witcher 3</h2>
+      <span>$50</span>
+      <div class="card-buttons">
+        <a class="details-btn" href="The Witcher 3/The Witcher 3_html.html">View Details</a>
+        <button class="btn add-btn"
+          data-id="4"
+          data-name="The Witcher 3"
+          data-price="50"
+          data-image="images/the witcher 3.jpeg">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="images/league of legends.jpeg">
+      <h2>League of Legends</h2>
+      <span>$0</span>
+      <div class="card-buttons">
+        <a class="details-btn" href="League of Legends/League of Legends_html.html">View Details</a>
+        <button class="btn add-btn"
+          data-id="5"
+          data-name="League of Legends"
+          data-price="0"
+          data-image="images/league of legends.jpeg">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="images/rocket league.jpg">
+      <h2>Galaxy Hunter</h2>
+      <span>$40</span>
+      <div class="card-buttons">
+        <a class="details-btn" href="Rocket League/Rocket League_html.html">View Details</a>
+        <button class="btn add-btn"
+          data-id="6"
+          data-name="Galaxy Hunter"
+          data-price="40"
+          data-image="images/rocket league.jpg">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  <div id="quick-add-modal" class="quick-add-modal">
+    <div class="quick-add-content">
+      <span class="close-modal" id="close-modal">&times;</span>
+      <img id="modal-image" src="" alt="Game Image" />
+      <h2 id="modal-title">Game Name</h2>
+      <p id="modal-price">$0</p>
+
+      <div class="modal-field">
+        <label for="modal-platform">Platform</label>
+        <select id="modal-platform">
+          <option value="PC">PC</option>
+          <option value="PS5">PS5</option>
+          <option value="Xbox Series X">Xbox Series X</option>
+        </select>
+      </div>
+
+      <div class="modal-field">
+        <label for="modal-edition">Edition</label>
+        <select id="modal-edition">
+          <option value="Standard">Standard</option>
+          <option value="Deluxe">Deluxe (+$10)</option>
+          <option value="Ultimate">Ultimate (+$20)</option>
+        </select>
+      </div>
+
+      <div class="modal-field">
+        <label for="modal-quantity">Quantity</label>
+        <input type="number" id="modal-quantity" min="1" value="1" />
+      </div>
+
+      <button id="confirm-add" class="confirm-add-btn">Add To Cart</button>
+    </div>
+  </div>
+
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart" class="close-cart-btn">Close</button>
+    </div>
+    <ul id="cart-items"></ul>
+    <div class="cart-footer">
+      <div class="cart-total-box">
+        <span>Total:</span>
+        <span>$<span id="cart-total">0</span></span>
+      </div>
+      <button id="checkout-btn" class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <script src="games_js.js"></script>
+  <script src="../shared/auth-nav.js"></script>
+  <script src="../shared/cart.js"></script>
+</body>
+
+</html>

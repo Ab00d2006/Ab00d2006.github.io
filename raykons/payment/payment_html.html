@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment</title>
+  <link rel="stylesheet" href="payment_css.css" />
+</head>
+
+<body>
+  <div class="modal">
+    <div class="modal-header">
+      <img src="../Images/logo.jpg" alt="Site Logo" class="site-logo" />
+      <h2>Complete Your Payment</h2>
+      <p id="payment-order-total" style="margin-top:10px; color:#ffd700; font-weight:600;">
+        Total: $0.00
+      </p>
+    </div>
+
+    <form class="form" id="paymentForm">
+      <div class="payment--options">
+        <button
+          type="button"
+          class="payment-btn paypal"
+          onclick="window.open('https://www.paypal.com','_blank')"
+        >
+          <img src="images/PayPal_Logo2014.svg.png" alt="PayPal Logo" />
+        </button>
+
+        <button
+          type="button"
+          class="payment-btn apple-pay"
+          onclick="window.open('https://www.apple.com/apple-pay/','_blank')"
+        >
+          <img src="images/Apple_Pay_logo.svg.png" alt="Apple Pay Logo" />
+        </button>
+
+        <button
+          type="button"
+          class="payment-btn google-pay"
+          onclick="window.open('https://pay.google.com/','_blank')"
+        >
+          <img src="images/Google_Pay_Logo.svg.png" alt="Google Pay Logo" />
+        </button>
+      </div>
+
+      <div class="separator">
+        <hr class="line" />
+        <p>or pay using credit card</p>
+        <hr class="line" />
+      </div>
+
+      <div class="credit-card-info--form">
+        <div class="input_container">
+          <label class="input_label" for="cardName">Card owner Full Name</label>
+          <input
+            id="cardName"
+            class="input_field"
+            type="text"
+            placeholder="John Doe"
+            autocomplete="cc-name"
+          />
+        </div>
+
+        <div class="input_container">
+          <label class="input_label" for="cardNumber">Card Number</label>
+          <input
+            id="cardNumber"
+            class="input_field"
+            type="text"
+            maxlength="19"
+            placeholder="0000 0000 0000 0000"
+            autocomplete="cc-number"
+          />
+        </div>
+
+        <div class="input_container split">
+          <div class="input_container">
+            <label class="input_label" for="expiryDate">Expiry Date</label>
+            <input
+              id="expiryDate"
+              class="input_field"
+              type="text"
+              maxlength="5"
+              placeholder="MM/YY"
+              autocomplete="cc-exp"
+            />
+          </div>
+
+          <div class="input_container">
+            <label class="input_label" for="cvv">CVV</label>
+            <input
+              id="cvv"
+              class="input_field"
+              type="text"
+              maxlength="3"
+              placeholder="123"
+              autocomplete="cc-csc"
+            />
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="checkout-btn">
+        PAY NOW
+        <div class="star-1">
+          <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1"
+            style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+            viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <g id="Layer_x0020_1">
+              <path class="fil0"
+                d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z">
+              </path>
+            </g>
+          </svg>
+        </div>
+        <div class="star-2">
+          <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1"
+            style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+            viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <g id="Layer_x0020_1">
+              <path class="fil0"
+                d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z">
+              </path>
+            </g>
+          </svg>
+        </div>
+        <div class="star-3">
+          <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1"
+            style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+            viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <g id="Layer_x0020_1">
+              <path class="fil0"
+                d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z">
+              </path>
+            </g>
+          </svg>
+        </div>
+        <div class="star-4">
+          <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1"
+            style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+            viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <g id="Layer_x0020_1">
+              <path class="fil0"
+                d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z">
+              </path>
+            </g>
+          </svg>
+        </div>
+        <div class="star-5">
+          <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1"
+            style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+            viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <g id="Layer_x0020_1">
+              <path class="fil0"
+                d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z">
+              </path>
+            </g>
+          </svg>
+        </div>
+        <div class="star-6">
+          <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1"
+            style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+            viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <g id="Layer_x0020_1">
+              <path class="fil0"
+                d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z">
+              </path>
+            </g>
+          </svg>
+        </div>
+      </button>
+
+      <p id="paymentMessage" style="margin:0; text-align:center; font-size:14px;"></p>
+    </form>
+  </div>
+
+  <script src="/front/payment/payment_js.js"></script>
+</body>
+</html>

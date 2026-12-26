@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Raykons</title>
+  <link rel="stylesheet" href="/login/login_css.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="login-box">
+      <a class="back-home" href="../index.html">← Back to Home</a>
+
+      <p class="form-title">Login</p>
+      <p class="form-subtitle">Sign in to access your Raykons account.</p>
+
+      <form id="loginForm">
+        <div class="user-box">
+          <input required type="email" name="email" id="loginEmail" placeholder=" " />
+          <label for="loginEmail">Email</label>
+        </div>
+
+        <div class="user-box">
+          <input required type="password" name="password" id="loginPassword" placeholder=" " />
+          <label for="loginPassword">Password</label>
+        </div>
+
+        <p id="loginMessage" class="message"></p>
+
+        <button type="submit" id="loginBtn">Sign In</button>
+      </form>
+
+      <p class="switch-text">
+        Don't have an account?
+        <a href="../sign up/signup_html.html" class="switch-link">Sign up</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="/front/login/login_js.js "></script>
+</body>
+</html>

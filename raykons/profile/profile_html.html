@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Profile | Raykons</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="profile_css.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="profile-container">
+    <header class="site-header">
+      <div class="head-left">
+        <a href="../index.html">
+          <img src="../Images/logo.jpg" alt="Raykons logo" />
+        </a>
+      </div>
+
+      <div class="head-right">
+        <a class="nav-btn" href="../contact us/contactus_html.html">CONTACT US</a>
+        <a class="nav-btn" href="../index.html">HOME</a>
+        <button id="logoutBtn" class="nav-btn logout-btn" type="button">LOG OUT</button>
+      </div>
+    </header>
+
+    <main class="profile-main">
+      <section class="profile-hero-card">
+        <div class="profile-hero-overlay"></div>
+
+        <div class="profile-hero-top">
+          <div class="avatar-panel">
+            <div class="avatar-frame">
+              <img id="profileAvatarImage" src="default-avatar.svg" alt="Profile avatar" />
+              <div class="avatar-fallback" id="avatarInitial">R</div>
+            </div>
+            <p class="avatar-hint">Default avatar until you upload your own picture.</p>
+          </div>
+
+          <div class="profile-summary">
+            <p class="profile-label">My Account</p>
+            <h1 id="profileName">Loading...</h1>
+            <p class="profile-email"><span id="profileEmail">Loading...</span></p>
+
+            <div class="profile-badges">
+              <span class="profile-badge" id="profileRole">customer</span>
+              <span class="profile-badge muted">Raykons Member</span>
+            </div>
+          </div>
+
+          <div class="profile-actions">
+            <button type="button" id="editProfileToggleBtn" class="primary-btn">Edit Profile</button>
+          </div>
+        </div>
+
+        <div class="profile-content-grid">
+          <section class="profile-info-card">
+            <div class="card-heading">
+              <h2>Profile Details</h2>
+              <p>Your live account information from the database.</p>
+            </div>
+
+            <div class="profile-info">
+              <div class="info-row">
+                <span class="info-title">First name</span>
+                <span class="info-value" id="profileFirst">-</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-title">Last name</span>
+                <span class="info-value" id="profileLast">-</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-title">Phone</span>
+                <span class="info-value" id="profilePhone">-</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-title">City</span>
+                <span class="info-value" id="profileCity">-</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-title">Country</span>
+                <span class="info-value" id="profileCountry">-</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-title">Address</span>
+                <span class="info-value" id="profileAddress">-</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="edit-profile-box hidden" id="editProfilePanel">
+            <div class="card-heading">
+              <h2>Edit Profile</h2>
+              <p>Update your info and save it directly to the database.</p>
+            </div>
+
+            <form id="editProfileForm" class="edit-profile-form">
+              <div class="avatar-upload-box">
+                <label for="editAvatar" class="upload-label">Profile Picture</label>
+                <div class="avatar-upload-row">
+                  <div class="avatar-preview-small">
+                    <img id="avatarPreviewImage" src="default-avatar.svg" alt="Avatar preview" />
+                  </div>
+                  <div class="upload-inputs">
+                    <input type="file" id="editAvatar" accept="image/*" />
+                    <small>PNG, JPG or WEBP. Image will be optimized before saving.</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-grid two-columns">
+                <div class="form-group">
+                  <label for="editFirstName">First Name</label>
+                  <input type="text" id="editFirstName" placeholder="Enter first name" />
+                </div>
+
+                <div class="form-group">
+                  <label for="editLastName">Last Name</label>
+                  <input type="text" id="editLastName" placeholder="Enter last name" />
+                </div>
+              </div>
+
+              <div class="form-grid two-columns">
+                <div class="form-group">
+                  <label for="editPhone">Phone</label>
+                  <input type="text" id="editPhone" placeholder="Enter phone number" />
+                </div>
+
+                <div class="form-group">
+                  <label for="editCity">City</label>
+                  <input type="text" id="editCity" placeholder="Enter city" />
+                </div>
+              </div>
+
+              <div class="form-grid two-columns">
+                <div class="form-group">
+                  <label for="editCountry">Country</label>
+                  <input type="text" id="editCountry" placeholder="Enter country" />
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="editAddress">Address</label>
+                  <input type="text" id="editAddress" placeholder="Enter address" />
+                </div>
+              </div>
+
+              <p id="profileMessage" class="profile-message"></p>
+
+              <div class="form-actions">
+                <button type="button" id="cancelEditBtn" class="secondary-btn">Cancel</button>
+                <button type="submit" id="saveProfileBtn" class="save-btn">Save Changes</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© Raykons 2026. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="../profile/profile_js.js"></script>
+</body>
+</html>

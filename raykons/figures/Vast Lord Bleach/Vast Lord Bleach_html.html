@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vast Lord Bleach - Rayckons</title>
+  <link rel="stylesheet" href="Vast Lord Bleach_css.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <header>
+    <div class="head-left">
+      <img src="../../Images/logo.jpg" alt="Rayckons Logo" />
+    </div>
+
+    <div class="head-right">
+      <a href="../../index.html">HOME</a>
+      <a href="../figures_html.html">FIGURES</a>
+      <a href="../../games/games_html.html">GAMES</a>
+      <a href="../../outfits/outfits_html.html">OUTFITS</a>
+
+      <div class="cart-icon" id="cart-btn">
+        <i class='bx bxs-cart'></i>
+        <span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="product-page">
+    <div class="product-gallery">
+      <div class="main-image-box">
+        <img id="main-product-image" src="../images/ichigo Getsugatensho.jpg" alt="Vast Lord Bleach" />
+      </div>
+
+      <div class="thumbs">
+        <img class="thumb active" src="../images/ichigo Getsugatensho.jpg" alt="Vast Lord thumb 1" />
+        <img class="thumb" src="../images/ichigo Getsugatensho.jpg" alt="Vast Lord thumb 2" />
+        <img class="thumb" src="../images/ichigo Getsugatensho.jpg" alt="Vast Lord thumb 3" />
+      </div>
+    </div>
+
+    <div class="product-info">
+      <p class="product-tag">Anime Premium Figure</p>
+      <h1>Vast Lord (Bleach)</h1>
+
+      <div class="rating-row">
+        <div class="stars">
+          <i class='bx bxs-star'></i>
+          <i class='bx bxs-star'></i>
+          <i class='bx bxs-star'></i>
+          <i class='bx bxs-star'></i>
+          <i class='bx bxs-star-half'></i>
+        </div>
+        <span>4.9 / 5 Collector Rating</span>
+      </div>
+
+      <p class="price" id="product-price">$130</p>
+
+      <p class="description">
+        A dark and aggressive Bleach collectible inspired by one of the most unforgettable transformation moments in anime.
+        Built for collectors who want intense shelf presence, sharp energy, and a premium anime display piece.
+      </p>
+
+      <div class="options-grid">
+        <div class="option-box">
+          <label for="edition">Edition</label>
+          <select id="edition">
+            <option value="Standard">Standard</option>
+            <option value="Collector">Collector (+$20)</option>
+            <option value="Exclusive">Exclusive (+$35)</option>
+          </select>
+        </div>
+
+        <div class="option-box">
+          <label for="scale">Scale</label>
+          <select id="scale">
+            <option value="1/12">1/12</option>
+            <option value="1/8">1/8 (+$15)</option>
+            <option value="1/6">1/6 (+$30)</option>
+          </select>
+        </div>
+
+        <div class="option-box">
+          <label for="quantity">Quantity</label>
+          <input type="number" id="quantity" min="1" value="1" />
+        </div>
+      </div>
+
+      <div class="action-buttons">
+        <button
+          class="add-btn"
+          id="add-to-cart-btn"
+          type="button"
+          data-id="3"
+          data-name="Vast Lord (Bleach)"
+          data-price="130"
+          data-image="../images/ichigo Getsugatensho.jpg">
+          Add To Cart
+        </button>
+
+        <a href="../figures_html.html" class="back-btn">Back To Figures</a>
+      </div>
+
+      <div class="features">
+        <div class="feature-card">
+          <i class='bx bx-shield-quarter'></i>
+          <div>
+            <h3>Dark Premium Finish</h3>
+            <p>Sharp anime styling with a dramatic collector-focused presentation.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <i class='bx bx-package'></i>
+          <div>
+            <h3>Collector Safe Packaging</h3>
+            <p>Protected delivery for premium display figures.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <i class='bx bx-medal'></i>
+          <div>
+            <h3>Anime Shelf Impact</h3>
+            <p>Perfect for Bleach fans and high-energy collector displays.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="details-section">
+    <div class="details-box">
+      <h2>Product Overview</h2>
+      <p>
+        Vast Lord is designed for collectors who want intensity, motion, and dark visual energy in their setup.
+        The figure is ideal for anime shelves, premium gaming rooms, and fans who prefer stronger transformation-based designs
+        over standard calm poses.
+      </p>
+    </div>
+
+    <div class="details-box">
+      <h2>Specifications</h2>
+      <ul>
+        <li><strong>Material:</strong> Premium Resin / PVC Finish</li>
+        <li><strong>Category:</strong> Anime Display Figure</li>
+        <li><strong>Style:</strong> Transformation Collector Piece</li>
+        <li><strong>Packaging:</strong> Reinforced Premium Box</li>
+        <li><strong>Best For:</strong> Anime shelves, Bleach collections, dark premium setups</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart" class="close-cart-btn" type="button">Close</button>
+    </div>
+
+    <ul id="cart-items"></ul>
+
+    <div class="cart-footer">
+      <div class="cart-total-box">
+        <span>Total:</span>
+        <span>$<span id="cart-total">0</span></span>
+      </div>
+      <button id="checkout-btn" type="button" class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Rayckons</h3>
+        <p>Premium figures, outfits, and gaming collectibles for true fans.</p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <a href="../../index.html">Home</a>
+        <a href="../figures_html.html">Figures</a>
+        <a href="../../games/games_html.html">Games</a>
+      </div>
+
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>Email: support@rayckons.com</p>
+        <p>Phone: +20 100 000 0000</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Rayckons. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="Vast Lord Bleach_js.js"></script>
+</body>
+</html>

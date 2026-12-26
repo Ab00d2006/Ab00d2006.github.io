@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Elder Scrolls V - Rayckons</title>
+  <link rel="stylesheet" href="The Elder Scrolls V_css.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="head-left">
+      <img src="../../Images/logo.jpg" alt="Rayckons Logo" />
+    </div>
+    <div class="head-right">
+      <a href="../../index.html">HOME</a>
+      <a href="../games_html.html">GAMES</a>
+      <a href="../../outfits/outfits_html.html">OUTFITS</a>
+      <a href="../../figures/figures_html.html">FIGURES</a>
+      <div class="cart-icon" id="cart-btn">
+        <i class='bx bxs-cart'></i>
+        <span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-page">
+    <section class="product-gallery">
+      <div class="main-image">
+        <img id="current-img" src="../images/The Elder Scrolls V.jpg" alt="The Elder Scrolls V" />
+      </div>
+      <div class="thumb-images">
+        <img class="thumb active-thumb" src="../images/The Elder Scrolls V.jpg" alt="The Elder Scrolls V" />
+        <img class="thumb" src="../images/The Elder Scrolls V.jpg" alt="The Elder Scrolls V" />
+        <img class="thumb" src="../images/The Elder Scrolls V.jpg" alt="The Elder Scrolls V" />
+      </div>
+    </section>
+
+    <section class="product-details">
+      <h1>The Elder Scrolls V: Skyrim Special Edition</h1>
+      <p class="price">$50</p>
+      <p class="description">
+        Explore a massive open world of dragons, ruins, magic, and legendary quests. Skyrim Special Edition
+        delivers a classic fantasy RPG experience built around freedom, discovery, and character progression.
+      </p>
+
+      <div class="product-options">
+        <div class="option-group">
+          <label>Choose Platform:</label>
+          <div class="platform-options">
+            <button class="platform-btn active" data-platform="PC">PC</button>
+            <button class="platform-btn" data-platform="PlayStation">PlayStation</button>
+            <button class="platform-btn" data-platform="Xbox">Xbox</button>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <label>Choose Edition:</label>
+          <div class="edition-options">
+            <button class="edition-btn active" data-edition="Standard">Standard</button>
+            <button class="edition-btn" data-edition="Deluxe">Deluxe</button>
+            <button class="edition-btn" data-edition="Ultimate">Ultimate</button>
+          </div>
+        </div>
+
+        <p class="final-price">Final Price: $<span id="final-price">50</span></p>
+      </div>
+
+      <div class="quantity-box">
+        <button class="qty-btn" id="minus">-</button>
+        <span id="qty-value">1</span>
+        <button class="qty-btn" id="plus">+</button>
+      </div>
+
+      <button class="btn" id="add-btn">Add To Cart</button>
+    </section>
+  </main>
+
+  <section class="related-products">
+    <h2>Game Information</h2>
+    <div class="related-container">
+      <div class="card">
+        <h3>Available Platforms</h3>
+        <span>PC / PlayStation / Xbox</span>
+        <p>Playable across major PC and console ecosystems.</p>
+      </div>
+      <div class="card">
+        <h3>Game Size</h3>
+        <span>12 GB</span>
+        <p>PC version requires 12 GB of free hard drive space.</p>
+      </div>
+      <div class="card">
+        <h3>Genre</h3>
+        <span>Open-World RPG</span>
+        <p>Create your own build and explore at your own pace.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="related-products">
+    <h2>Minimum Requirements (PC)</h2>
+    <div class="product-details">
+      <ul class="features">
+        <li>OS: Windows 7 / 8.1 / 10 (64-bit)</li>
+        <li>Processor: Intel i5-750 / AMD Phenom II X4-945 or better</li>
+        <li>Memory: 8 GB RAM</li>
+        <li>Graphics: NVIDIA GTX 470 1GB / AMD HD 7870 2GB or better</li>
+        <li>Storage: 12 GB free HDD space</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="related-products">
+    <h2>Recommended Requirements (PC)</h2>
+    <div class="product-details">
+      <ul class="features">
+        <li>OS: Windows 7 / 8.1 / 10 (64-bit)</li>
+        <li>Processor: Intel i5-2400 / AMD FX-8320 or better</li>
+        <li>Memory: 8 GB RAM</li>
+        <li>Graphics: NVIDIA GTX 780 3GB / AMD R9 290 4GB or better</li>
+        <li>Storage: 12 GB free HDD space</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="related-products">
+    <h2>Console Notes</h2>
+    <div class="product-details">
+      <ul class="features">
+        <li>Console versions do not use PC-style minimum/recommended parts lists.</li>
+        <li>Install size and patch size can vary by platform generation and store region.</li>
+        <li>Performance and visuals depend on the console version you purchase.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="cart-drawer" id="cart-drawer">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <div class="cart-footer">
+      <div class="cart-total-box">
+        <span>Total:</span>
+        <span>$<span id="cart-total">0</span></span>
+      </div>
+      <button id="checkout-btn" class="checkout-btn">Checkout</button>
+      <button id="close-cart" class="close-cart-btn">Close</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Rayckons</h3>
+        <p>Your destination for premium game pages, figures, outfits, and collectibles.</p>
+      </div>
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <a href="../../index.html">Home</a>
+        <a href="../games_html.html">Games</a>
+        <a href="../../outfits/outfits_html.html">Outfits</a>
+      </div>
+      <div class="footer-box">
+        <h3>Support</h3>
+        <p>Email: support@rayckons.com</p>
+        <p>Phone: +20 100 000 0000</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Rayckons. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="The Elder Scrolls V_js.js"></script>
+</body>
+</html>

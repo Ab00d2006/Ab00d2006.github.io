@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raykons Admin Dashboard</title>
+
+  <link rel="stylesheet" href="admin dashboard_css.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <div class="dashboard-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo">R</div>
+        <div>
+          <h1>Raykons</h1>
+          <p>Admin Dashboard</p>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-link active" data-section="dashboard">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Dashboard</span>
+        </button>
+
+        <button class="nav-link" data-section="products">
+          <i class="fa-solid fa-box-open"></i>
+          <span>Products</span>
+        </button>
+
+        <button class="nav-link" data-section="orders">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span>Orders</span>
+        </button>
+
+        <button class="nav-link" data-section="users">
+          <i class="fa-solid fa-users"></i>
+          <span>Users</span>
+        </button>
+
+        <button class="nav-link" data-section="payments">
+          <i class="fa-solid fa-credit-card"></i>
+          <span>Payments</span>
+        </button>
+
+        <button class="nav-link" data-section="settings">
+          <i class="fa-solid fa-gear"></i>
+          <span>Settings</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="admin-mini-card">
+          <div class="avatar">A</div>
+          <div>
+            <h4 id="sidebarAdminName">Admin</h4>
+            <p id="sidebarAdminEmail">admin@example.com</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-only" id="menuToggle" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div>
+            <h2 id="pageTitle">Dashboard</h2>
+            <p class="muted">Manage your real store data from one place.</p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="globalSearch" placeholder="Search products, orders, users..." />
+          </div>
+
+          <button class="icon-btn" id="refreshBtn" aria-label="Refresh data">
+            <i class="fa-solid fa-rotate-right"></i>
+          </button>
+
+          <button class="logout-btn" id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Logout</span>
+          </button>
+        </div>
+      </header>
+
+      <div id="feedbackMessage" class="feedback hidden"></div>
+
+      <!-- DASHBOARD -->
+      <section class="content-section active" id="dashboardSection">
+        <div class="grid-cards">
+          <article class="stat-card">
+            <div>
+              <p>Total Products</p>
+              <h3 id="totalProducts">0</h3>
+            </div>
+            <div class="stat-icon"><i class="fa-solid fa-box"></i></div>
+          </article>
+
+          <article class="stat-card">
+            <div>
+              <p>Total Orders</p>
+              <h3 id="totalOrders">0</h3>
+            </div>
+            <div class="stat-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          </article>
+
+          <article class="stat-card">
+            <div>
+              <p>Total Users</p>
+              <h3 id="totalUsers">0</h3>
+            </div>
+            <div class="stat-icon"><i class="fa-solid fa-user-group"></i></div>
+          </article>
+
+          <article class="stat-card">
+            <div>
+              <p>Total Revenue</p>
+              <h3 id="totalRevenue">$0.00</h3>
+            </div>
+            <div class="stat-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h3>Recent Products</h3>
+                <p class="muted">Latest products added by admin</p>
+              </div>
+              <button class="panel-btn" data-open-section="products">View all</button>
+            </div>
+            <div id="recentProducts" class="list-stack"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h3>Recent Orders</h3>
+                <p class="muted">Latest real orders from customers</p>
+              </div>
+              <button class="panel-btn" data-open-section="orders">View all</button>
+            </div>
+            <div id="recentOrders" class="list-stack"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTS -->
+      <section class="content-section" id="productsSection">
+        <div class="section-head">
+          <div>
+            <h3>Products</h3>
+            <p class="muted">Add, edit, and manage your real products.</p>
+          </div>
+
+          <div class="section-actions">
+            <select id="categoryFilter" class="field small-field">
+              <option value="all">All Categories</option>
+              <option value="Outfits">Outfits</option>
+              <option value="Games">Games</option>
+              <option value="Figures">Figures</option>
+            </select>
+
+            <button class="primary-btn" id="addProductBtn">
+              <i class="fa-solid fa-plus"></i>
+              <span>Add Product</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Category</th>
+                  <th>Price</th>
+                  <th>Stock</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="productsTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ORDERS -->
+      <section class="content-section" id="ordersSection">
+        <div class="section-head">
+          <div>
+            <h3>Orders</h3>
+            <p class="muted">Real customer orders only.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody id="ordersTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- USERS -->
+      <section class="content-section" id="usersSection">
+        <div class="section-head">
+          <div>
+            <h3>Users</h3>
+            <p class="muted">Users registered on your real site.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>User</th>
+                  <th>Email</th>
+                  <th>Status</th>
+                  <th>Joined</th>
+                </tr>
+              </thead>
+              <tbody id="usersTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAYMENTS -->
+      <section class="content-section" id="paymentsSection">
+        <div class="section-head">
+          <div>
+            <h3>Payments</h3>
+            <p class="muted">Real payment records only.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Payment ID</th>
+                  <th>Customer</th>
+                  <th>Method</th>
+                  <th>Amount</th>
+                  <th>State</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody id="paymentsTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SETTINGS -->
+      <section class="content-section" id="settingsSection">
+        <div class="section-head">
+          <div>
+            <h3>Settings</h3>
+            <p class="muted">Admin profile and store info.</p>
+          </div>
+        </div>
+
+        <div class="settings-grid">
+          <div class="panel">
+            <h4 class="panel-title">Admin Profile</h4>
+
+            <div class="form-grid">
+              <div class="field-group">
+                <label for="adminName">Admin Name</label>
+                <input class="field" type="text" id="adminName" placeholder="Enter admin name" />
+              </div>
+
+              <div class="field-group">
+                <label for="adminEmail">Email</label>
+                <input class="field" type="email" id="adminEmail" placeholder="Enter admin email" />
+              </div>
+
+              <div class="field-group full-width">
+                <label for="storeName">Store Name</label>
+                <input class="field" type="text" id="storeName" placeholder="Enter store name" />
+              </div>
+            </div>
+
+            <div class="settings-actions">
+              <button class="primary-btn" id="saveSettingsBtn">
+                <i class="fa-solid fa-floppy-disk"></i>
+                <span>Save Settings</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h4 class="panel-title">Live Store Info</h4>
+
+            <div class="summary-boxes">
+              <div class="summary-item">
+                <span>Data Source</span>
+                <strong>Supabase</strong>
+              </div>
+
+              <div class="summary-item">
+                <span>Products</span>
+                <strong>Managed by Admin</strong>
+              </div>
+
+              <div class="summary-item">
+                <span>Orders / Payments</span>
+                <strong>Generated by Real Customers</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="dashboard-footer">
+        <p>© 2026 Raykons Admin Dashboard</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal hidden" id="productModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 id="modalTitle">Add Product</h3>
+          <p class="muted">Fill product information below.</p>
+        </div>
+
+        <button class="icon-btn" id="closeModalBtn" aria-label="Close modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <form id="productForm" class="form-grid">
+        <input type="hidden" id="editingProductId" />
+
+        <div class="field-group">
+          <label for="productName">Product Name</label>
+          <input class="field" type="text" id="productName" placeholder="Enter product name" required />
+        </div>
+
+        <div class="field-group">
+          <label for="productCategory">Category</label>
+          <select class="field" id="productCategory" required>
+            <option value="">Select category</option>
+            <option value="Outfits">Outfits</option>
+            <option value="Games">Games</option>
+            <option value="Figures">Figures</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="productPrice">Price</label>
+          <input class="field" type="number" id="productPrice" min="0" step="0.01" placeholder="99.99" required />
+        </div>
+
+        <div class="field-group">
+          <label for="productStock">Stock</label>
+          <input class="field" type="number" id="productStock" min="0" step="1" placeholder="10" required />
+        </div>
+
+        <div class="field-group full-width">
+          <label for="productImage">Image URL</label>
+          <input class="field" type="url" id="productImage" placeholder="https://example.com/product-image.jpg" />
+        </div>
+
+        <div class="field-group full-width">
+          <label for="productDescription">Description</label>
+          <textarea class="field textarea" id="productDescription" placeholder="Write a short description..." required></textarea>
+        </div>
+
+        <div class="modal-actions full-width">
+          <button type="button" class="secondary-btn" id="cancelModalBtn">Cancel</button>
+          <button type="submit" class="primary-btn" id="saveProductBtn">
+            <i class="fa-solid fa-check"></i>
+            <span>Save Product</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="admin dashboard_js.js"></script>
+  <script type="module" src="supabase.js"></script>
+</body>
+</html>

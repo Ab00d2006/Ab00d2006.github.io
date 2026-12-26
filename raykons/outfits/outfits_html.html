@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosplays - Rayckons</title>
+  <link rel="stylesheet" href="outfits_css.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <div class="head-left">
+      <img src="../Images/logo.jpg" alt="logo" />
+    </div>
+
+    <div class="head-right">
+      <a href="/front/index.html">HOME</a>
+      <a href="/front/games/games_html.html">GAMES</a>
+      <a href="/front/figures/figures_html.html">FIGURES</a>
+
+      <div class="cart-icon" id="cart-btn">
+        🛒
+        <span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="cosplay-hero">
+    <h1>OUTFIT COLLECTION</h1>
+    <p>Unleash your style and Become the model</p>
+  </section>
+
+  <section class="cosplay-container">
+
+    <div class="card">
+      <img src="images/johnny silverhand cyberpunk 2077 hoodie.png">
+      <h2>Johnny Silverhand (Cyberpunk 2077)</h2>
+      <span>$120</span>
+      <div class="card-buttons">
+        <a href="Johnny Silverhand (Cyberpunk 2077)/Johnny Silverhand (Cyberpunk 2077)_html.html"
+          class="details-btn">View Details</a>
+        <button class="btn add-btn"
+          data-id="7"
+          data-name="Johnny Silverhand (Cyberpunk 2077)"
+          data-price="120"
+          data-image="images/johnny silverhand cyberpunk 2077 hoodie.png">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/shippuden masked hoodie.png">
+      <h2>Shippuden Masked Hoodie</h2>
+      <span>$80</span>
+      <div class="card-buttons">
+        <a href="Shippuden Masked Hoodie/Shippuden Masked Hoodie_html.html" class="details-btn">View Details</a>
+        <button class="btn add-btn"
+          data-id="8"
+          data-name="Shippuden Masked Hoodie"
+          data-price="80"
+          data-image="images/shippuden masked hoodie.png">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/Black bulls black claver t-shirt.png">
+      <h2>Black Bulls T-Shirt</h2>
+      <span>$50</span>
+      <div class="card-buttons">
+        <a href="Black bulls black claver t-shirt/Black bulls black claver t-shirt_html.html"
+          class="details-btn">View Details</a>
+        <button class="btn add-btn"
+          data-id="9"
+          data-name="Black Bulls T-Shirt"
+          data-price="50"
+          data-image="images/Black bulls black claver t-shirt.png">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/Straw hat grand feet one piece varsity jacket.png">
+      <h2>Straw Hat Varsity Jacket</h2>
+      <span>$110</span>
+      <div class="card-buttons">
+        <a href="Straw Hat Grand Feet (One Piece) Varsity Jacket/Straw Hat Grand Feet (One Piece) Varsity Jacket_html.html"
+          class="details-btn">View Details</a>
+        <button class="btn add-btn"
+          data-id="10"
+          data-name="Straw Hat Varsity Jacket"
+          data-price="110"
+          data-image="images/Straw hat grand feet one piece varsity jacket.png">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/yuji jujutsu kaisen t shirt.png">
+      <h2>Yuji Itadori Outfit</h2>
+      <span>$90</span>
+      <div class="card-buttons">
+        <a href="Yuji Itadori (Jujutsu Kaisen)/Yuji Itadori (Jujutsu Kaisen)_html.html"
+          class="details-btn">View Details</a>
+        <button class="btn add-btn"
+          data-id="11"
+          data-name="Yuji Itadori Outfit"
+          data-price="90"
+          data-image="images/yuji jujutsu kaisen t shirt.png">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/call-of-duty-ghost jacket.png">
+      <h2>Call of Duty Ghost Jacket</h2>
+      <span>$130</span>
+      <div class="card-buttons">
+        <a href="Call of Duty Ghost Jacket/Call of Duty Ghost Jacket_html.html" class="details-btn">View Details</a>
+        <button class="btn add-btn"
+          data-id="12"
+          data-name="Call of Duty Ghost Jacket"
+          data-price="130"
+          data-image="images/call-of-duty-ghost jacket.png">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  <div id="quick-add-modal" class="quick-add-modal">
+    <div class="quick-add-content">
+      <span class="close-modal" id="close-modal">&times;</span>
+      <img id="modal-image" src="" alt="Product Image">
+      <h2 id="modal-title">Product Name</h2>
+      <p id="modal-price">$0</p>
+
+      <div class="modal-field">
+        <label for="modal-color">Color</label>
+        <select id="modal-color">
+          <option value="Black">Black</option>
+          <option value="White">White</option>
+          <option value="Red">Red</option>
+        </select>
+      </div>
+
+      <div class="modal-field">
+        <label for="modal-size">Size</label>
+        <select id="modal-size">
+          <option value="S">S (-$5)</option>
+          <option value="M" selected>M</option>
+          <option value="L">L (+$5)</option>
+        </select>
+      </div>
+
+      <div class="modal-field">
+        <label for="modal-quantity">Quantity</label>
+        <input type="number" id="modal-quantity" min="1" value="1">
+      </div>
+
+      <button id="confirm-add" class="confirm-add-btn">Add To Cart</button>
+    </div>
+  </div>
+
+  <div class="cart-drawer" id="cart-drawer">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <div class="cart-footer">
+      <div class="cart-total-box">
+        <span>Total:</span>
+        <span>$<span id="cart-total">0</span></span>
+      </div>
+      <button id="checkout-btn" type="button" class="checkout-btn">Checkout</button>
+      <button id="close-cart" class="close-cart-btn">Close</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Rayckons</h3>
+        <p>Your ultimate destination for gaming outfits, figures and collectibles.</p>
+      </div>
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <a href="../index.html">Home</a>
+        <a href="../games/games_html.html">Games</a>
+        <a href="../figures/figures_html.html">Figures</a>
+      </div>
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>Email: support@rayckons.com</p>
+        <p>Phone: +20 100 000 0000</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Rayckons. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="outfits_js.js"></script>
+  <script src="../shared/auth-nav.js"></script>
+  <script src="../shared/cart.js"></script>
+</body>
+
+</html>

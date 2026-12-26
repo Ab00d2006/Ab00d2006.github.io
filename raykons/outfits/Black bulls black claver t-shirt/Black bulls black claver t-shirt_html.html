@@ -1,0 +1,184 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black Bulls Black Claver T-shirt - Rayckons</title>
+  <link rel="stylesheet" href="Black bulls black claver t-shirt_css.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="head-left">
+      <img src="../../Images/logo.jpg" alt="logo">
+    </div>
+    <div class="head-right">
+      <a href="../../index.html">HOME</a>
+      <a href="../../games/games_html.html">GAMES</a>
+      <a href="../../figures/figures_html.html">FIGURES</a>
+      <div class="cart-icon" id="cart-btn">
+        🛒 <span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-page">
+    <section class="product-gallery">
+      <div class="main-image">
+        <img id="current-img" src="../images/Black bulls black claver t-shirt.png" alt="Black Bulls T-shirt">
+      </div>
+      <div class="thumb-images">
+        <img class="thumb" src="images/Black bulls black claver t-shirt 1.png" alt="Black Bulls T-shirt 1">
+        <img class="thumb" src="images/Black bulls black claver t-shirt 2.jpeg" alt="Black Bulls T-shirt 2">
+        <img class="thumb" src="images/Black bulls black claver t-shirt 3.webp" alt="Black Bulls T-shirt 3">
+      </div>
+    </section>
+
+    <section class="product-details">
+      <h1>Black Bulls Black Claver T-shirt</h1>
+      <p class="price">$110</p>
+      <p class="description">
+        Show your loyalty to the legendary Black Bulls squad with the Black Clover Black Bulls T-Shirt. Made from soft,
+        breathable fabric, this t-shirt is designed for everyday comfort and style. Featuring the iconic Black Bulls
+        emblem, it’s the perfect choice for anime fans who want to stand out. Lightweight, durable, and easy to match
+        with any outfit, this t-shirt is great for casual wear, conventions, or hanging out with friends.
+      </p>
+
+      <ul class="features">
+        <li>Material: 100% cotton</li>
+        <li>Sizes: S, M, L</li>
+        <li>Unisex design</li>
+      </ul>
+
+      <div class="product-options">
+        <div class="option-group">
+          <label>Choose Color:</label>
+          <div class="color-options">
+            <button class="color-btn active" data-color="Black">Black</button>
+            <button class="color-btn" data-color="White">White</button>
+            <button class="color-btn" data-color="Red">Red</button>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <label>Choose Size:</label>
+          <div class="size-options">
+            <button class="size-btn active" data-size="S" data-extra="0">S</button>
+            <button class="size-btn" data-size="M" data-extra="5">M</button>
+            <button class="size-btn" data-size="L" data-extra="10">L</button>
+          </div>
+        </div>
+
+        <p class="final-price">
+          Final Price: $<span id="final-price">110</span>
+        </p>
+      </div>
+
+      <div class="quantity-box">
+        <button class="qty-btn" id="minus">-</button>
+        <span id="qty-value">1</span>
+        <button class="qty-btn" id="plus">+</button>
+      </div>
+
+      <button class="btn add-btn" data-id="3" data-name="Black Bulls Black Claver T-shirt" data-price="110">
+        Add To Cart
+      </button>
+    </section>
+
+    <section class="related-products">
+      <h2>More Outfits</h2>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev">&lt;</button>
+
+        <div class="related-container">
+          <div class="card">
+            <img src="../images/shippuden masked hoodie.png" alt="Shippuden Masked Hoodie">
+            <h3>Shippuden Masked Hoodie</h3>
+            <span>$150</span>
+            <a href="../shippuden masked hoodie/shippuden masked hoodie_html.html" class="btn">View Details</a>
+          </div>
+
+          <div class="card">
+            <img src="../images/johnny silverhand cyberpunk 2077 hoodie.png" alt="Johnny Silverhand Hoodie">
+            <h3>Johnny Silverhand Hoodie</h3>
+            <span>$120</span>
+            <a href="../johnny silverhand (cyberpunk 2077)/johnny silverhand (cyberpunk 2077)_html.html"
+              class="btn">View Details</a>
+          </div>
+
+          <div class="card">
+            <img src="../images/Straw hat grand feet one piece varsity jacket.png" alt="Straw Hat Jacket">
+            <h3>Straw Hat Jacket</h3>
+            <span>$150</span>
+            <a href="../straw hat grand feet one piece varsity jacket/straw hat grand feet one piece varsity jacket_html.html"
+              class="btn">View Details</a>
+          </div>
+
+          <div class="card">
+            <img src="../images/call-of-duty-ghost jacket.png" alt="Call of Duty Ghost Jacket">
+            <h3>Call of Duty Ghost Jacket</h3>
+            <span>$130</span>
+            <a href="../call-of-duty-ghost jacket/call-of-duty-ghost jacket_html.html" class="btn">View Details</a>
+          </div>
+
+          <div class="card">
+            <img src="../images/yuji jujutsu kaisen t shirt.png" alt="Yuji Jujutsu Kaisen T-Shirt">
+            <h3>Yuji Jujutsu Kaisen T-Shirt</h3>
+            <span>$140</span>
+            <a href="../yuji jujutsu kaisen t shirt/yuji jujutsu kaisen t shirt_html.html" class="btn">View Details</a>
+          </div>
+        </div>
+
+        <button class="carousel-btn next">&gt;</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="cart-drawer" id="cart-drawer">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+
+    <div class="cart-footer">
+      <div class="cart-total-box">
+        <span>Total:</span>
+        <span>$<span id="cart-total">0</span></span>
+      </div>
+
+      <button id="checkout-btn" class="checkout-btn">Checkout</button>
+      <button id="close-cart" class="close-cart-btn">Close</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Rayckons</h3>
+        <p>Your ultimate destination for gaming outfits, figures and collectibles.</p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <a href="../../index.html">Home</a>
+        <a href="../../games/games_html.html">Games</a>
+        <a href="../../figures/figures_html.html">Figures</a>
+      </div>
+
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>Email: support@rayckons.com</p>
+        <p>Phone: +20 100 000 0000</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Rayckons. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="Black bulls black claver t-shirt_js.js"></script>
+</body>
+
+</html>

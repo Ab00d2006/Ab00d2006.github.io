@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Raykons</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="Images/website icon.jpeg">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="head-left">
+                <img src="Images/logo.jpg" alt="logo" onclick="location.href='index.html'" />
+                <button class="contact-btn" onclick="location.href='contact us/contactus_html.html'">
+                    CONTACT US
+                </button>
+            </div>
+
+            <div class="head-right">
+                <p><a href="https://www.facebook.com/share/18c1tGtWtp/" target="_blank">COMMUNITY</a></p>
+                <p><a href="outfits/outfits_html.html">OUTFITS</a></p>
+                <p><a href="games/games_html.html">GAMES</a></p>
+                <p><a href="figures/figures_html.html">FIGURES</a></p>
+                <p id="loginLink"><a href="login/login_html.html">LOG IN</a></p>
+                <p id="profileLink" style="display: none;"><a href="profile/profile_html.html">PROFILE</a></p>
+            </div>
+        </header>
+
+        <section class="hero-section autoBlur">
+            <div class="hero-vid">
+                <video autoplay muted playsinline id="heroVideo" class="hero-video">
+                    <source src="Videos/hero-1.mp4" type="video/mp4">
+                </video>
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-info">
+                    <h4>WELCOME TO RAYKONS</h4>
+                    <h1>ENTER THE NEXT LEVEL OF GAMING</h1>
+                    <h3>
+                        Discover premium outfits, iconic figures, and legendary games in one powerful universe built for real players.
+                    </h3>
+
+                    <div class="hero-buttons">
+                        <button class="explore-btn" onclick="location.href='games/games_html.html'">EXPLORE NOW</button>
+                        <button class="learn-btn" onclick="location.href='Aboutus/aboutus_html.html'">LEARN MORE</button>
+                    </div>
+                </div>
+
+                <h1 class="gaming-text">RAYKONS</h1>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <h2>Welcome to Raykons</h2>
+            <div>
+                <h1>DISCOVER THE WORLD'S LARGEST SHARED ADVENTURE</h1>
+            </div>
+
+            <div class="image-box autoTakeFull">
+                <img src="Images/about.webp" alt="about-img" />
+            </div>
+
+            <h4>Game of Games begins your life now an MMORPG</h4>
+            <h5>
+                Step into Raykons – where every game is an adventure, every click sparks action,
+                and every player becomes a legend. Level up your world today!
+            </h5>
+        </section>
+
+        <section class="info-section">
+            <h3>INTO THE METAGAME LAYER</h3>
+            <p>
+                A cross platform metagame experience, turning your activities across web2 and web3 games
+                into a rewarding adventure.
+            </p>
+
+            <div class="info-cards">
+                <div class="card autoDisplay">
+                    <h1>COMMUNITY</h1>
+                    <p>Join a global community of gamers, share tips, and team up for epic adventures.</p>
+                    <video src="Videos/feature-1.mp4" autoplay loop muted playsinline></video>
+                    <button onclick="location.href='https://www.facebook.com/share/18c1tGtWtp/'">CHECK NOW</button>
+                </div>
+
+                <div class="card autoDisplay">
+                    <h1>OUTFITS</h1>
+                    <p>Discover and shop the best cosplay outfits inspired by your favorite games and anime.</p>
+                    <video src="Videos/feature-2.mp4" autoplay loop muted playsinline></video>
+                    <button onclick="location.href='outfits/outfits_html.html'">SHOP NOW</button>
+                </div>
+
+                <div class="card autoDisplay">
+                    <h1>GAMES</h1>
+                    <p>Explore new games, join tournaments, and level up your skills in one hub.</p>
+                    <video src="Videos/feature-3.mp4" autoplay loop muted playsinline></video>
+                    <button onclick="location.href='games/games_html.html'">SHOP NOW</button>
+                </div>
+
+                <div class="card autoDisplay">
+                    <h1>FIGURES</h1>
+                    <p>Collect exclusive gaming and anime figures to display your passion on your shelf.</p>
+                    <video src="Videos/feature-4.mp4" autoplay loop muted playsinline></video>
+                    <button onclick="location.href='figures/figures_html.html'">SHOP NOW</button>
+                </div>
+
+                <div class="card autoDisplay">
+                    <video src="Videos/feature-5.mp4" autoplay loop muted playsinline></video>
+                </div>
+
+                <div class="card autoDisplay">
+                    <h1>MORE COMING SOON</h1>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div>
+                <h1>LET'S BUILD THE NEW ERA OF GAMING TOGETHER</h1>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="Images/logo.jpg" alt="Raykons Logo">
+                    <h3>RAYKONS</h3>
+                    <p>Your premium destination for gaming outfits, collectible figures, and iconic titles.</p>
+                </div>
+
+                <div class="footer-nav">
+                    <a href="games/games_html.html">GAMES</a>
+                    <a href="outfits/outfits_html.html">OUTFITS</a>
+                    <a href="figures/figures_html.html">FIGURES</a>
+                    <a href="contact us/contactus_html.html">CONTACT</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Raykons. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="ap.js"></script>
+    <script type="module" src="shared/auth-nav.js"></script>
+</body>
+
+</html>

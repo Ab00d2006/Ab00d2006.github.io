@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Rayckons</title>
+  <link rel="stylesheet" href="checkout_css.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="head-left">
+      <img src="../Images/logo.jpg" alt="Logo">
+    </div>
+    <div class="head-right">
+      <a href="../index.html">Home</a>
+    </div>
+  </header>
+
+  <!-- Products Section -->
+  <section class="section-products">
+    <h2>Your Cart</h2>
+    <hr class="separator">
+    <div id="checkout-items">
+      <!-- Products will appear here via JS -->
+    </div>
+  </section>
+
+  <!-- Delivery Info Section -->
+  <section class="section-delivery">
+    <h2>Delivery Information</h2>
+    <p class="guidance">
+      Please fill in your details carefully. Make sure your phone number is correct and reachable at all times.
+      Double-check your address before submitting. All fields are required for smooth delivery.
+    </p>
+    <hr class="separator">
+    <form id="checkout-form">
+      <input type="text" name="fullname" placeholder="Full Name" required id="full-name">
+      <input type="tel" name="phone" placeholder="Phone Number" required id="phone">
+      <input type="email" name="email" placeholder="Email" required id="email">
+      <input type="text" name="address" placeholder="Street Address" required id="address">
+      <input type="text" name="city" placeholder="City" required id="city">
+      <input type="text" name="province" placeholder="Province" required id="province">
+      <input type="text" name="zip" placeholder="ZIP Code" required id="zip">
+      <select name="payment" required>
+        <option value="">Select Payment Method</option>
+        <option value="cod">Cash on Delivery</option>
+        <option value="online">Online Payment</option>
+      </select>
+      <button type="submit" class="btn" id="complete-payment">Complete Payment</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Thank you for shopping with Rayckons! We value your time and trust. Make sure your details are correct for faster delivery.</p>
+    <p>&copy; 2026 Rayckons. All rights reserved.</p>
+  </footer>
+
+  <script src="/front/check out/checkout_js.js"></script>
+</body>
+</html>

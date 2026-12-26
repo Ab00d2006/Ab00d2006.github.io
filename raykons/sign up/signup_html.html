@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | Raykons</title>
+  <link rel="stylesheet" href="signup_css.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <form class="form" id="registerForm">
+      <a class="back-home" href="../index.html">← Back to Home</a>
+
+      <p class="title">Create Account</p>
+      <p class="message">Join Raykons and unlock your premium gaming experience.</p>
+
+      <div class="flex">
+        <label>
+          <input class="input" type="text" id="firstname" required placeholder=" " />
+          <span>First name</span>
+        </label>
+
+        <label>
+          <input class="input" type="text" id="lastname" required placeholder=" " />
+          <span>Last name</span>
+        </label>
+      </div>
+
+      <label>
+        <input class="input" type="email" id="email" required placeholder=" " />
+        <span>Email</span>
+      </label>
+
+      <label>
+        <input class="input" type="tel" id="phone" required placeholder=" " />
+        <span>Phone</span>
+      </label>
+
+      <div class="flex">
+        <label>
+          <input class="input" type="text" id="city" required placeholder=" " />
+          <span>City</span>
+        </label>
+
+        <label>
+          <input class="input" type="text" id="country" required placeholder=" " />
+          <span>Country</span>
+        </label>
+      </div>
+
+      <label>
+        <input class="input" type="text" id="address" required placeholder=" " />
+        <span>Address</span>
+      </label>
+
+      <label>
+        <input class="input" type="password" id="password" required placeholder=" " />
+        <span>Password</span>
+      </label>
+
+      <label>
+        <input class="input" type="password" id="confirmPassword" required placeholder=" " />
+        <span>Confirm password</span>
+      </label>
+
+      <p id="error" class="error-text"></p>
+
+      <button class="submit" type="submit">Create Account</button>
+
+      <p class="signin">
+        Already have an account?
+        <a href="../login/login_html.html">Sign in</a>
+      </p>
+    </form>
+  </div>
+
+  <script src="signup_js.js"></script>
+</body>
+</html>

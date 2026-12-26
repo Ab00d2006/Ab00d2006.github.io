@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cart | Raykons</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="cart_css.css" />
+</head>
+<body>
+  <div class="cart-page">
+    <header class="cart-header">
+      <a href="../index.html" class="back-link">← Back to Home</a>
+      <h1>My Cart</h1>
+      <p>Your selected products are here.</p>
+    </header>
+
+    <main class="cart-main">
+      <section class="cart-items-section">
+        <div id="cartMessage" class="cart-message"></div>
+        <div id="cartItems" class="cart-items"></div>
+      </section>
+
+      <aside class="cart-summary">
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+          <span>Items</span>
+          <span id="summaryItems">0</span>
+        </div>
+
+        <div class="summary-row">
+          <span>Total</span>
+          <span id="summaryTotal">$0.00</span>
+        </div>
+
+        <button class="checkout-btn" id="checkoutBtn" type="button">
+          Proceed to Checkout
+        </button>
+      </aside>
+    </main>
+  </div>
+
+  <script src="cart_js.js"></script>
+</body>
+</html>

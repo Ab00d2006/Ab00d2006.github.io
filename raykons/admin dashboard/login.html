@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raykons Admin Login</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.85)),
+        url("../Images/stones.png") center/cover no-repeat;
+      color: white;
+      padding: 20px;
+    }
+
+    .login-box {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(20, 20, 20, 0.95);
+      border: 1px solid rgba(255, 215, 0, 0.18);
+      border-radius: 20px;
+      padding: 32px 24px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .brand img {
+      width: 72px;
+      height: 72px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 12px;
+      border: 2px solid rgba(255, 215, 0, 0.35);
+    }
+
+    .brand h1 {
+      font-size: 28px;
+      color: #ffd700;
+      margin-bottom: 6px;
+    }
+
+    .brand p {
+      color: #cfcfcf;
+      font-size: 14px;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .field-group label {
+      font-size: 14px;
+      color: #f1f1f1;
+    }
+
+    .field-group input {
+      width: 100%;
+      padding: 14px 14px;
+      border-radius: 12px;
+      border: 1px solid #444;
+      background: #121212;
+      color: white;
+      outline: none;
+      transition: 0.2s ease;
+    }
+
+    .field-group input:focus {
+      border-color: #ffd700;
+      box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.1);
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #ffd700, #ffb300);
+      color: #111;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      transition: 0.2s ease;
+      margin-top: 6px;
+    }
+
+    .login-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(255, 215, 0, 0.22);
+    }
+
+    .login-btn:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .helper-text {
+      margin-top: 14px;
+      text-align: center;
+      color: #bdbdbd;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .error-message {
+      min-height: 22px;
+      margin-top: 14px;
+      text-align: center;
+      color: #ff7b7b;
+      font-size: 14px;
+    }
+
+    .success-message {
+      color: #62f5c0 !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <div class="brand">
+      <img src="../Images/logo.jpg" alt="Raykons Logo" />
+      <h1>Raykons</h1>
+      <p>Admin Dashboard Login</p>
+    </div>
+
+    <div class="field-group">
+      <label for="email">Admin Email</label>
+      <input type="email" id="email" placeholder="Enter your email" autocomplete="email" />
+    </div>
+
+    <div class="field-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password" />
+    </div>
+
+    <button id="loginBtn" class="login-btn" type="button">Login</button>
+
+    <p id="error" class="error-message"></p>
+
+    <p class="helper-text">
+      This page handles the front-end login flow and redirects correctly to the admin dashboard.
+    </p>
+  </div>
+
+  <script type="module" src="auth.js"></script>
+</body>
+</html>

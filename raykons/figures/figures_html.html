@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Figures - Rayckons</title>
+  <link rel="stylesheet" href="figures_css.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <header>
+    <div class="head-left">
+      <img src="../Images/logo.jpg" alt="Rayckons Logo" />
+    </div>
+
+    <div class="head-right">
+      <a href="../index.html">HOME</a>
+      <a href="../outfits/outfits_html.html">OUTFITS</a>
+      <a href="../games/games_html.html">GAMES</a>
+
+      <div class="cart-icon" id="cart-btn">
+        <i class='bx bxs-cart'></i>
+        <span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="figures-hero">
+    <h1>FIGURE COLLECTION</h1>
+    <p>Premium statues, legendary warriors, and display pieces built for true collectors.</p>
+  </section>
+
+  <section class="figures-container">
+
+    <div class="figure-card">
+      <img src="images/Arm of Malenia Life-Size.jpg" alt="Arm of Malenia Life-Size" />
+      <h2>Arm of Malenia Life-Size</h2>
+      <span>$300</span>
+      <div class="card-buttons">
+        <button class="details-btn" type="button"
+          data-detail-url="./Arm of Malenia Life-Size/Arm of Malenia Life-Size_html.html">
+          View Details
+        </button>
+        <button class="btn add-btn" type="button"
+          data-id="13"
+          data-name="Arm of Malenia"
+          data-price="300"
+          data-image="images/Arm of Malenia Life-Size.jpg">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <img src="images/iron man big statue.webp" alt="Iron Man Battle Damaged Suit" />
+      <h2>Iron Man (Battle Damaged Suit)</h2>
+      <span>$250</span>
+      <div class="card-buttons">
+        <button class="details-btn" type="button"
+          data-detail-url="./Iron Man Battle Damaged Suit/Iron Man Battle Damaged Suit_html.html">
+          View Details
+        </button>
+        <button class="btn add-btn" type="button"
+          data-id="14"
+          data-name="Iron Man Figure"
+          data-price="250"
+          data-image="images/iron man big statue.webp">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <img src="images/ichigo Getsugatensho.jpg" alt="Vast Lord Ichigo" />
+      <h2>Vast Lord (Bleach)</h2>
+      <span>$200</span>
+      <div class="card-buttons">
+        <button class="details-btn" type="button"
+          data-detail-url="./Vast Lord Bleach/Vast Lord Bleach_html.html">
+          View Details
+        </button>
+        <button class="btn add-btn" type="button"
+          data-id="15"
+          data-name="Vast Lord Figure"
+          data-price="200"
+          data-image="images/ichigo Getsugatensho.jpg">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <img src="images/toji zenin.jpg" alt="Fushiguro Toji Basic Form" />
+      <h2>Fushiguro Toji (Basic Form)</h2>
+      <span>$180</span>
+      <div class="card-buttons">
+        <button class="details-btn" type="button"
+          data-detail-url="./Fushiguro Toji Basic Form/Fushiguro Toji Basic Form_html.html">
+          View Details
+        </button>
+        <button class="btn add-btn" type="button"
+          data-id="16"
+          data-name="Toji Fushiguro Figure"
+          data-price="180"
+          data-image="images/toji zenin.jpg">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <img src="images/guts berserk.jpeg" alt="Guts Berserk Figure" />
+      <h2>Guts (Berserk)</h2>
+      <span>$220</span>
+      <div class="card-buttons">
+        <button class="details-btn" type="button"
+          data-detail-url="./Guts Berserk/Guts Berserk_html.html">
+          View Details
+        </button>
+        <button class="btn add-btn" type="button"
+          data-id="17"
+          data-name="Guts Figure"
+          data-price="220"
+          data-image="images/guts berserk.jpeg">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <img src="images/God Of War Baldur.webp" alt="Kratos Statue God of War" />
+      <h2>Kratos Statue (God of War)</h2>
+      <span>$270</span>
+      <div class="card-buttons">
+        <button class="details-btn" type="button"
+          data-detail-url="./Kratos Statue God of War/Kratos Statue God of War_html.html">
+          View Details
+        </button>
+        <button class="btn add-btn" type="button"
+          data-id="18"
+          data-name="Kratos Statue"
+          data-price="270"
+          data-image="images/God Of War Baldur.webp">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  <div id="quick-add-modal" class="quick-add-modal">
+    <div class="quick-add-content">
+      <span class="close-modal" id="close-modal">&times;</span>
+      <img id="modal-image" src="" alt="Figure Image" />
+      <h2 id="modal-title">Figure Name</h2>
+      <p id="modal-price">$0</p>
+
+      <div class="modal-field">
+        <label for="modal-edition">Edition</label>
+        <select id="modal-edition">
+          <option value="Standard">Standard</option>
+          <option value="Collector">Collector (+$20)</option>
+          <option value="Exclusive">Exclusive (+$35)</option>
+        </select>
+      </div>
+
+      <div class="modal-field">
+        <label for="modal-scale">Scale</label>
+        <select id="modal-scale">
+          <option value="1/12">1/12</option>
+          <option value="1/8">1/8 (+$15)</option>
+          <option value="1/6">1/6 (+$30)</option>
+        </select>
+      </div>
+
+      <div class="modal-field">
+        <label for="modal-quantity">Quantity</label>
+        <input type="number" id="modal-quantity" min="1" value="1" />
+      </div>
+
+      <button id="confirm-add" class="confirm-add-btn">Add To Cart</button>
+    </div>
+  </div>
+
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart" class="close-cart-btn" type="button">Close</button>
+    </div>
+    <ul id="cart-items"></ul>
+    <div class="cart-footer">
+      <div class="cart-total-box">
+        <span>Total:</span>
+        <span>$<span id="cart-total">0</span></span>
+      </div>
+      <button id="checkout-btn" type="button" class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Rayckons</h3>
+        <p>Premium gaming figures, collectibles, outfits, and everything built for fans who display what they love.</p>
+      </div>
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <a href="../index.html">Home</a>
+        <a href="../games/games_html.html">Games</a>
+        <a href="../outfits/outfits_html.html">Outfits</a>
+      </div>
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>Email: support@rayckons.com</p>
+        <p>Phone: +20 100 000 0000</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Rayckons. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="figures_js.js"></script>
+  <script src="../shared/auth-nav.js"></script>
+  <script src="../shared/cart.js"></script>
+</body>
+
+</html>
